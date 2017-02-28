@@ -8,6 +8,9 @@ BoltInspector was created to solve a simple problem I encountered when using Bol
 ## Table of Contents
 
 Get Bolt Inspector
+
 Using Bolt Inspector
+
 List of Commands
+
 Error Messages
