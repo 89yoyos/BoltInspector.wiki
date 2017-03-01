@@ -7,10 +7,10 @@ BoltInspector was created to solve a simple problem I encountered when using Bol
 
 ## Table of Contents
 
-Get Bolt Inspector
+[Get Bolt Inspector](https://github.com/89yoyos/BoltInspector/wiki/Get-Bolt-Inspector)
 
-Using Bolt Inspector
+[Using Bolt Inspector](https://github.com/89yoyos/BoltInspector/wiki/Using-Bolt-Inspector)
 
-List of Commands
+[Commands](https://github.com/89yoyos/BoltInspector/wiki/Commands)
 
-Error Messages
+[Error Messages](https://github.com/89yoyos/BoltInspector/wiki/Error-Messages)
