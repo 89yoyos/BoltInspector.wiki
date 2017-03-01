@@ -40,21 +40,20 @@ Once Bolt Inspector is reading a database, you will see a simple prompt
 This tells you the name of the database you're currently accessing in the first brackets (`example.db`), and your current location in that database in parentheses next to it (`~/`). The tilde symbol (~) is used to signify the root of the database.
 
 There are 12 commands built in to Bolt Inspector as of the latest version (February 28, 2017). They are as follows:
+* [Bucket](https://github.com/89yoyos/BoltInspector/wiki/Commands#bucket)
+* [CD](https://github.com/89yoyos/BoltInspector/wiki/Commands#cd)
+* [Copy](https://github.com/89yoyos/BoltInspector/wiki/Commands#copy)
+* [Delete](https://github.com/89yoyos/BoltInspector/wiki/Commands#delete)
+* [Empty](https://github.com/89yoyos/BoltInspector/wiki/Commands#empty)
+* [Exit](https://github.com/89yoyos/BoltInspector/wiki/Commands#exit)
+* [Help](https://github.com/89yoyos/BoltInspector/wiki/Commands#help)
+* [List](https://github.com/89yoyos/BoltInspector/wiki/Commands#list)
+* [Move](https://github.com/89yoyos/BoltInspector/wiki/Commands#move)
+* [Print](https://github.com/89yoyos/BoltInspector/wiki/Commands#print)
+* [RList](https://github.com/89yoyos/BoltInspector/wiki/Commands#rlist)
+* [Write](https://github.com/89yoyos/BoltInspector/wiki/Commands#write)
 
-* Bucket
-* CD
-* Copy
-* Delete
-* Empty
-* Exit
-* Help
-* List
-* Move
-* Print
-* RList
-* Write
-
-For more information on how each of these works, you can visit the commands page.
+For more information on how each of these works, you can visit the [commands page](https://github.com/89yoyos/BoltInspector/wiki/Commands).
 
 
 ## Important Information
