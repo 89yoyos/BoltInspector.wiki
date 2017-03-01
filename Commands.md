@@ -1,17 +1,17 @@
 # Commands
 Bolt Inspector has 12 commands as of the latest release (February 28, 2017).
-* Bucket
-* CD
-* Copy
-* Delete
-* Empty
-* Exit
-* Help
-* List
-* Move
-* Print
-* RList
-* Write
+* [Bucket](https://github.com/89yoyos/BoltInspector/wiki/Commands#bucket)
+* [CD](https://github.com/89yoyos/BoltInspector/wiki/Commands#cd)
+* [Copy](https://github.com/89yoyos/BoltInspector/wiki/Commands#copy)
+* [Delete](https://github.com/89yoyos/BoltInspector/wiki/Commands#delete)
+* [Empty](https://github.com/89yoyos/BoltInspector/wiki/Commands#empty)
+* [Exit](https://github.com/89yoyos/BoltInspector/wiki/Commands#exit)
+* [Help](https://github.com/89yoyos/BoltInspector/wiki/Commands#help)
+* [List](https://github.com/89yoyos/BoltInspector/wiki/Commands#list)
+* [Move](https://github.com/89yoyos/BoltInspector/wiki/Commands#move)
+* [Print](https://github.com/89yoyos/BoltInspector/wiki/Commands#print)
+* [RList](https://github.com/89yoyos/BoltInspector/wiki/Commands#rlist)
+* [Write](https://github.com/89yoyos/BoltInspector/wiki/Commands#write)
 
 
 ### Bucket
